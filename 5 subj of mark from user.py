@@ -1,0 +1,7 @@
+a=int(input("enter english marks"))
+b=int(input("enter maths marks"))
+c=int(input("enter science marks"))
+d=int(input("enter social studies marks"))
+e=int(input("enter computer science marks"))
+f=(a+b+c+d+e)
+print("the average marks of five subjects is:", f)
