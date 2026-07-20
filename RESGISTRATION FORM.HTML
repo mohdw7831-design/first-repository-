@@ -1,0 +1,80 @@
+<!DOCTYPE HTML >
+<head>
+    <style>
+        form
+        {
+            background-color: aquamarine;
+          text-align :center  ;
+          font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+          font-size: medium;
+          font-display: auto;
+          text-decoration-color: dimgray;
+        }
+    input[type="text"]
+    {
+        width: 100px;
+        height: 10px;
+        border: 2px solid black;
+        border-radius: 10px;
+        padding: 5px;
+    }
+    label
+    {
+        color:red;
+    }
+    input:focus
+    {
+        border-color: darkblue;
+        outline: 2px;
+        background-color:cornsilk;
+        color:black;
+        font-style:oblique;
+    }
+    input[type="submit"] {
+    background: linear-gradient(45deg, #ff7e5f, #feb47b);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+    </style>
+</head>
+<html>
+    <form>
+        name 
+        <input type="text" name="text">
+        <br><br>
+        age
+        <input type="radio" value="age" name="male">male
+        <input type="radio" value="age" name="female">female
+        <br><br>
+        standrd
+        <input type="text" name ="standard">
+        <br><br>
+        school/college name:
+        <input type ="text">
+        <br><br>
+        last acedimic pect %
+        <input type="number">
+        <br><br>
+        address
+        <textarea >address</textarea>
+        <br><br>
+moblie no :
+<input type="number">
+<br><br>
+
+<input type =submit value="submit" width="50",heigh="50" color="red">
+<br><br>
+</form>
+
+</html>
